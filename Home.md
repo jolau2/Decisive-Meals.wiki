@@ -1,3 +1,3 @@
 Welcome to the Decisive-Meals wiki!
 
-![](https://ibb.co/dsvcUm)
+This is a concept of an application that randomly selects a restaurant for you.
